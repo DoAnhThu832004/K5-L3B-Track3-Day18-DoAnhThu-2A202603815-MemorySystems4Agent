@@ -1,0 +1,17 @@
+
+### Bonus B1 — Confidence threshold (Advanced, decay mặc định)
+
+|   Threshold |   Recall Standard |   Recall Stress |   Recall Hedge (tự viết) |   Memory Standard (B) |   Memory Hedge (B) |
+|-------------|-------------------|-----------------|--------------------------|-----------------------|--------------------|
+|        0    |              1    |             1   |                     0.25 |                   785 |                338 |
+|        0.7  |              1    |             1   |                     1    |                   785 |                333 |
+|        0.95 |              0.39 |             0.5 |                     0.25 |                   174 |                134 |
+
+### Bonus B2 — Memory decay (Advanced, threshold mặc định)
+
+| Decay policy                |   Recall Standard |   Recall Stress |   Prompt tokens Standard |   Memory Standard (B) |
+|-----------------------------|-------------------|-----------------|--------------------------|-----------------------|
+| Tắt decay                   |              1    |               1 |                    24059 |                   785 |
+| Mặc định (half-life 60–200) |              1    |               1 |                    24059 |                   785 |
+| Vừa (half-life 40)          |              1    |               1 |                    24059 |                   785 |
+| Gắt (half-life 15)          |              0.79 |               1 |                    22661 |                   581 |
